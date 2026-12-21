@@ -1,0 +1,81 @@
+<div class="member-container">
+    <div class="wrapper">
+        <div class="member-page">
+            <div class="header">
+                <span>Members</span>
+                <p>Library Management System &bull; Demo data</p>
+            </div>
+
+            <div class="top-container">
+                <div class="search-bar">
+                    <mat-form-field class="full-width-member" appearance="outline">
+                        <input matInput placeholder="Search by title or author">
+                    </mat-form-field>
+
+                </div>
+                <div class="add-button">
+                    <button mat-flat-button class="button-width-mem" (click)="openDialog()"><mat-icon aria-hidden="false">add</mat-icon>Add Members</button>
+                </div>
+            </div>
+
+            <div class="main">
+                <div class="member-container">
+                    <div class="member-head">
+                        <span class="bk-head-black">Library Members</span>
+                    </div>
+
+                    <div class="member-table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>NAME</th>
+                                    <th>EMAIL</th>
+                                    <th>MEMBERSHIP</th>
+                                    <th>STATUS</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                @for(member of membersDetail; track member.id){
+                                <tr>
+                                    <td>
+                                        <span class="member-name">{{member.name}}</span>
+                                    </td>
+
+                                    <td>
+                                        <p class="member-email">{{member.email}}</p>
+                                    </td>
+
+                                    <td>
+                                        <p class="member-ship">{{member.membership}}</p>
+                                    </td>
+
+                                    <td>
+                                        <div class="status">
+                                            <span>{{member.status}}</span>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <div class="action-btns">
+                                            <div class="edit-btn">
+                                                <button mat-flat-button class="edit button-width"><mat-icon
+                                                        class="black-icon">edit</mat-icon> Edit</button>
+                                            </div>
+                                            <div class="delete-btn">
+                                                <button mat-flat-button class="del button-width"><mat-icon
+                                                        class="black-icon">delete</mat-icon>Delete</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

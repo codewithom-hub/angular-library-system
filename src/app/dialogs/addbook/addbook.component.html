@@ -1,0 +1,58 @@
+<div class="dialog-container">
+        <div class="dialog">
+            <div class="dialog-head">
+                <h3 mat-dialog-title>Add New Book</h3>
+                <div class="icon-container">
+
+                </div>
+            </div>
+            <div class="wrapper">
+            <div class="form-container">
+                <form [formGroup]="addBookForm">
+                    <div class="row1">
+                        <div class="book-title">
+                            <span>Book Title</span>
+                            <mat-form-field appearance="outline">
+                                <input matInput formControlName="title">
+                            </mat-form-field>
+                        </div>
+
+                        <div class="author">
+                            <span>Author</span>
+                            <mat-form-field appearance="outline">
+                                <input matInput formControlName="author">
+                            </mat-form-field>
+                        </div>
+                    </div>
+
+                    <div class="row2">
+                        <div class="category">
+                            <span>Category</span>
+                            <mat-form-field appearance="outline">
+                                <mat-select value="Programming" formControlName="category">
+                                    <mat-option value="Programming">Programming</mat-option>
+                                    <mat-option value="Web Development">Web Development</mat-option>
+                                    <mat-option value="Software Design">Software Design</mat-option>
+                                    <mat-option value="Personal Growth">Personal Growth</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="isbn">
+                            <span>ISBN</span>
+                            <mat-form-field appearance="outline">
+                                <input matInput formControlName="isbn">
+                            </mat-form-field>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+
+            <mat-dialog-actions>
+                <button mat-flat-button (click)="cancelFrom()">Cancel</button>
+                <button mat-flat-button (click)="saveForm()" [disabled]="addBookForm.invalid" cdkFocusInitial>Save</button>
+            </mat-dialog-actions>
+        </div>
+    </div>
+</div>

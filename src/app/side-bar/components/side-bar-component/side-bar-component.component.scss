@@ -1,0 +1,112 @@
+.side-bar-container{
+    // background: #5938C0;
+    // background: radial-gradient(circle, rgba(89, 56, 192, 1) 10%, rgba(40, 32, 91, 1) 100%);
+    background-color: #28205b;
+    color: #c9c0f3;
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.title-container{
+    display: flex;
+    padding: 25px 35px;
+    justify-content:flex-start;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+
+    .logo-container{
+        background-color: #7954e8;
+        padding: 8px 10px;
+        border-radius: 15px;
+    }
+    p{
+        font-weight: 600;
+        font-size: 24px;
+        color: #ffffff;
+    }
+}
+.nav-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 10px;
+    flex-grow: 1;
+}
+
+.menu :hover{
+    border-radius: 10px;
+    background: #5938C0;
+    background: linear-gradient(270deg, rgba(90, 56, 192, 0.384) 0%, rgba(121, 84, 232, 0.39) 100%);
+
+    .icon-container ,img, p{
+        background: transparent;
+    }
+}
+.active-link{
+    background: #5938C0;
+    background: linear-gradient(270deg, rgba(89, 56, 192, 1) 0%, rgba(121, 84, 232, 1) 100%);
+    border-radius: 10px;
+}
+
+.nav-link{
+    cursor: pointer;
+    display: flex;
+    gap: 12px;
+    border-radius: 10px;
+    align-items: center;
+    padding-left: 20px;
+    flex-wrap: wrap;
+    p{
+        margin: 15px 0;
+        font-size: 15px;
+        color: #ffffff;
+    }
+
+}
+
+
+.white-icon{
+    filter: invert(100%);
+    width: 20px;
+}
+
+.bottom-container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 35px;
+    padding: 0 30px;
+}
+
+.admin-tag {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    .dot{
+        height: 8px;
+        width: 8px;
+        border-radius: 50px;
+        background-color: #c9c0f3;
+    }
+}
+
+@media (max-width: 768px){
+    .side-bar-container{
+        width: 90px;
+    }
+    .hide-text{
+        display: none;
+    }
+    .title-container{
+        padding: 20px 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .menu{
+        padding: 12px 0;
+    }
+}

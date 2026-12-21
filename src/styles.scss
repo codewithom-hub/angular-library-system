@@ -1,0 +1,94 @@
+/* You can add global styles to this file, and also import other style files */
+// * {
+//     outline: 1px solid red;
+// }
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+
+    p {
+        margin: 0;
+    }
+
+    span {
+        color: #17213d;
+    }
+
+    .black-icon {
+        color: #000000;
+    }
+
+    .button-width {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 30px;
+    }
+
+    .wrapper {
+        margin: auto;
+        width: 95%;
+    }
+
+    .header {
+        span {
+            font-size: 30px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        p {
+            padding-top: 8px;
+            color: #64748b;
+        }
+
+    }
+
+    .full-width {
+        width: 100%;
+        height: 70px;
+    }
+    .full-width-member{
+        width: 100%;
+        height: 60px;
+    }
+
+    .full-select-width {
+        color: red;
+        height: 70px;
+    }
+
+
+    .mat-mdc-unelevated-button {
+        --mdc-filled-button-container-shape: 8px;
+        --mdc-filled-button-container-color: #5429c7;
+        --mdc-filled-button-container-height: 45px;
+
+        span {
+            color: #ffff;
+            font-size: 16px;
+        }
+    }
+
+    .mdc-line-ripple {
+        display: none;
+    }
+
+    .mat-mdc-text-field-wrapper {
+        background: white;
+        border-radius: 12px;
+    }
+
+    .mat-mdc-select-arrow {
+        width: 24px;
+        height: 24px;
+        background-image: url("/icons/chevron-right.svg");
+        rotate: 90deg;
+
+        svg {
+            display: none;
+        }
+    }
+
+}

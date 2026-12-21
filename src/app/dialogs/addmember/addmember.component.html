@@ -1,0 +1,59 @@
+<div class="dialog-container">
+    <div class="dialog">
+        <div class="dialog-head">
+            <h3 mat-dialog-title>Add Member</h3>
+            <div class="icon-container">
+
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="form-container">
+                <form [formGroup]="addMemberForm">
+                    <div class="row1">
+                        <div class="book-title">
+                            <span>Name</span>
+                            <mat-form-field appearance="outline">
+                                <input matInput formControlName="name">
+                            </mat-form-field>
+                        </div>
+
+                        <div class="author">
+                            <span>Email</span>
+                            <mat-form-field appearance="outline">
+                                <input matInput formControlName="email">
+                            </mat-form-field>
+                        </div>
+                    </div>
+
+                    <div class="row2">
+                        <div class="category">
+                            <span>Member Type</span>
+                            <mat-form-field appearance="outline">
+                                <mat-select value="Student" formControlName="membership">
+                                    <mat-option value="Student">Student</mat-option>
+                                    <mat-option value="Faculty">Faculty</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="status">
+                            <span>Status</span>
+                            <mat-form-field appearance="outline">
+                                <mat-select value="Active" formControlName="status">
+                                    <mat-option value="Active">Active</mat-option>
+                                    <mat-option value="Inactive">Inactive</mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+
+            <mat-dialog-actions>
+                <button mat-flat-button (click)="cancelFrom()">Cancel</button>
+                <button mat-flat-button (click)="saveForm()" cdkFocusInitial [disabled]="addMemberForm.invalid">Save</button>
+            </mat-dialog-actions>
+        </div>
+    </div>
+</div>

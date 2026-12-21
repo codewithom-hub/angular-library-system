@@ -1,0 +1,22 @@
+.app-container{
+    display: flex;
+    height: 100vh;
+}
+
+.side-bar{
+    flex: 1;
+}
+.main-container-head{
+    position: sticky;
+    top:0;  
+    z-index: 2;
+}
+.main-container{
+    width: 100%;
+    background-color: #f6f5fc;
+    overflow-y: auto;
+}
+
+.pages-container{
+    padding-top: 20px;
+}

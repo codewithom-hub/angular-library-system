@@ -1,0 +1,90 @@
+span {
+    font-weight: 600;
+}
+
+.setting-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-bottom: 70px;
+}
+
+.main,
+.bottom-main {
+    border-radius: 15px;
+    background: #ffffff;
+    border: 2px solid #f1f0f8;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+
+.top-section {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.form-label {
+    font-weight: 500;
+    padding-bottom: 12px;
+}
+
+.middle-section {
+    display: flex;
+    gap: 12px;
+
+    .library-name-inp,
+    .loan-inp {
+        flex-grow: 1;
+    }
+}
+
+.bottom-section {
+    display: flex;
+    gap: 12px;
+
+    .theme-inp,
+    .notification-inp {
+        flex-grow: 1;
+    }
+}
+
+.bottom-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .label-head {
+        font-size: 18px;
+    }
+
+    .label-para {
+        color: #64748b;
+    }
+}
+
+::ng-deep .mat-mdc-form-field {
+    --mdc-outlined-text-field-container-shape: 14px;
+    --mdc-outlined-text-field-outline-color: #e5e8f2;
+    --mdc-outlined-text-field-hover-outline-color: #e5e8f2;
+    --mdc-outlined-text-field-focus-outline-color: #5429c7;
+    width: 100%;
+    --mat-select-focused-arrow-color: #5429c7;
+}
+
+@media (max-width: 768px) {
+
+    .bottom-section,
+    .middle-section {
+        flex-direction: column;
+    }
+}

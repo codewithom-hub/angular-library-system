@@ -1,0 +1,101 @@
+<div class="book-container">
+    <div class="wrapper">
+        <div class="book-page">
+            <div class="header">
+                <span>Books</span>
+                <p>Library Management System &bull; Demo data</p>
+            </div>
+
+            <div class="top-container">
+                <div class="search-bar">
+                    <mat-form-field class="full-width" appearance="outline">
+                        <input matInput placeholder="Search by title or author...">
+                    </mat-form-field>
+                </div>
+                <div class="book-category">
+                    <div class="select-category">
+                        <mat-form-field class="full-select-width" appearance="outline">
+                            <mat-select value="All category">
+                                <mat-option value="All category">All category</mat-option>
+                                <mat-option value="Programming">Programming</mat-option>
+                                <mat-option value="Web Development">Web Development</mat-option>
+                                <mat-option value="Software Design">Software Design</mat-option>
+                                <mat-option value="Personal Growth">Personal Growth</mat-option>
+                            </mat-select>
+                        </mat-form-field>
+                    </div>
+                    <div class="add-button">
+                        <button mat-flat-button (click)="openDialog()"><mat-icon aria-hidden="false">add</mat-icon>Add
+                            Book</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main">
+                <div class="books-container">
+                    <div class="book-head">
+                        <span class="bk-head-black">Book Collection </span><span class="bk-head-gray">(5 books)</span>
+                    </div>
+                    <div class="book-table-container">
+                        <table>
+                            <thead class="table-head">
+                                <tr>
+                                    <th>BOOK</th>
+                                    <th>CATEGORY</th>
+                                    <th>ISBN</th>
+                                    <th>STATUS</th>
+                                    <th>ACTIONS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody class="table-body">
+                                    @for(book of bookDetail; track book.id){
+                                    <tr>
+                                        <td>
+                                            <div class="book-info">
+                                                <div class="book-icon">
+                                                    <img [src]="book.cover" [alt]="book.title" width="50">
+                                                </div>
+                                                <div class="book-detail">
+                                                    <span>{{book.title}}</span>
+                                                    <p>{{book.author}}</p>
+                                                </div>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <p>{{book.category}}</p>
+                                        </td>
+
+                                        <td>
+                                            <p>{{book.isbn}}</p>
+                                        </td>
+
+                                        <td>
+                                            <div class="status">
+                                                <span>Available</span>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <div class="action-btns">
+                                                <div class="edit-btn">
+                                                    <button mat-flat-button class="edit button-width"><mat-icon
+                                                            class="black-icon">edit</mat-icon> Edit</button>
+                                                </div>
+                                                <div class="delete-btn">
+                                                    <button mat-flat-button class="del button-width"><mat-icon
+                                                            class="black-icon">delete</mat-icon>Delete</button>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

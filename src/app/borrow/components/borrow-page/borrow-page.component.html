@@ -1,0 +1,149 @@
+<div class="borrow-container">
+    <div class="wrapper">
+        <div class="borrow-page">
+            <div class="header">
+                <span>Borrow / Return</span>
+                <p>Library Management System &bull; Demo data</p>
+            </div>
+
+            <div class="issue-container">
+                <div class="issue-form">
+                    <div class="main-form">
+                        <p class="form-label">Select available book</p>
+                        <mat-form-field appearance="outline">
+                            <mat-select value="one">
+                                @for(book of bookDetail; track book.id){
+                                    <mat-option value="one">{{book.title}}</mat-option>
+                                }
+                            </mat-select>
+                        </mat-form-field>
+
+                        <p class="form-label">Select member</p>
+                        <mat-form-field appearance="outline">
+                            <mat-select value="one">
+                                 @for(member of memberDetail; track member.id){
+                                    <mat-option value="one">{{member.name}}</mat-option>
+                                }
+                            
+                            </mat-select>
+                        </mat-form-field>
+
+                        <div class="bottom-form-section">
+                            <div class="issue-date-box">
+                                <p class="form-label">Issued Date</p>
+                                <mat-form-field>
+                                    <input matInput [matDatepicker]="picker">
+                                    <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+                                    <mat-datepicker #picker></mat-datepicker>
+                                </mat-form-field>
+                            </div>
+
+                            <div class="due-date-box">
+                                <p class="form-label">Due Date</p>
+                                <mat-form-field>
+                                    <input matInput [matDatepicker]="picker1">
+                                    <mat-datepicker-toggle matIconSuffix [for]="picker1"></mat-datepicker-toggle>
+                                    <mat-datepicker #picker1></mat-datepicker>
+                                </mat-form-field>
+                            </div>
+                        </div>
+
+                        <button mat-flat-button>Confirm Issue</button>
+                    </div>
+                </div>
+
+                <div class="issue-summary">
+                    <div class="summary-container">
+                        <div class="sc-head">
+                            <span>Issue Summary</span>
+                            <p>Select a book and member to create a borrowing record. The book's availability will be
+                                updated.</p>
+                        </div>
+                        <div class="logo-container">
+                            <p class="bookshelf">📚</p>
+                            <span>Borrow &CenterDot; Read &CenterDot; Return</span>
+                            <p>Keep the collection moving</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="loan-container">
+                <div class="loan-table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>BOOK</th>
+                                    <th>MEMBER</th>
+                                    <th>ISSUE DATE</th>
+                                    <th>DUE DATE</th>
+                                    <th>STATUS/ACTIONS</th>
+                                </tr>
+                            </thead>
+    
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <span class="book-title">Angular in Action</span>
+                                    </td>
+    
+                                    <td>
+                                        <p class="member-name">Priya Sharma</p>
+                                    </td>
+    
+                                    <td>
+                                        <p class="issue-date">2026/11/01</p>
+                                    </td>
+
+                                    <td>
+                                        <p class="due-date">2026/11/15</p>
+                                    </td>
+    
+                                    <td>
+                                        <div class="status">
+                                            <span>Returned</span>
+                                        </div>
+                                    </td>
+    
+                                    <!-- <td>
+                                        <div class="action-btns">
+                                            
+                                        </div>
+                                    </td> -->
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <span class="book-title">Clean Code</span>
+                                    </td>
+    
+                                    <td>
+                                        <p class="member-name">John Doe</p>
+                                    </td>
+    
+                                    <td>
+                                        <p class="issue-date">2026/11/03</p>
+                                    </td>
+
+                                    <td>
+                                        <p class="due-date">2026/11/17</p>
+                                    </td>
+    
+                                    <!-- <td>
+                                        <div class="status">
+                                            <span>Returned</span>
+                                        </div>
+                                    </td> -->
+    
+                                    <td>
+                                        <div class="action-btns">
+                                            <button mat-flat-button class="status-btn">Mark Returned</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,68 @@
+<div class="side-bar-container">
+    <div class="title-container">
+        <div class="logo-container">
+            <img src="./icons/book-open.svg" alt="book-open" class="white-icon">
+        </div>
+        <p class="hide-text">{{newPageTitle}}</p>
+    </div>
+    <div class="nav-container">
+        <div class="menu" (click)="goToDashboard()" [class.active-link]="isPageActive('/')">
+            <div class="nav-link">
+                <div class="icon-container">
+                    <img src="./icons/dashboard.svg" class="white-icon" alt="dashboard">
+                </div>
+                <p class="hide-text">Dashboard</p>
+            </div>
+        </div>
+        <div class="menu" (click)="goToBooks()" [class.active-link]="isPageActive('/books')">
+            <div class="nav-link">
+                <div class="icon-container">
+                    <img src="./icons/books.svg" class="white-icon" alt="books">
+                </div>
+                <p class="hide-text">Books</p>
+            </div>
+        </div>
+        <div class="menu" (click)="goToMembers()" [class.active-link]="isPageActive('/members')">
+            <div class="nav-link">
+                <div class="icon-container">
+                    <img src="./icons/members.svg" class="white-icon" alt="members">
+                </div>
+                <p class="hide-text">Members</p>
+            </div>
+        </div>
+        <div class="menu" (click)="goToBorrow()" [class.active-link]="isPageActive('/borrow')">
+            <div class="nav-link" >
+                <div class="icon-container">
+                    <img src="./icons/borrow-return.svg" class="white-icon" alt="borrow-return">
+                </div>
+                <p class="hide-text">Borrow / Return</p>
+            </div>
+        </div>
+        <div class="menu" (click)="goToReports()" [class.active-link]="isPageActive('/reports')">
+            <div class="nav-link">
+                <div class="icon-container">
+                    <img src="./icons/reports.svg" class="white-icon" alt="reports">
+                </div>
+                <p class="hide-text">Reports</p>
+            </div>
+        </div>
+        <div class="menu" (click)="goToSettings()" [class.active-link]="isPageActive('/settings')">
+            <div class="nav-link">
+                <div class="icon-container">
+                    <img src="./icons/settings.svg" class="white-icon" alt="settings">
+                </div>
+                <p class="hide-text">Settings</p>
+            </div>
+        </div>
+    </div>
+    <div class="hide-text">
+        <div class="bottom-container">
+            <div class="admin-tag">
+                <div class="dot"></div>
+                <p>Admin profile</p>
+            </div>
+            <p>Angular 18 demo</p>
+        </div>
+    </div>
+
+</div>
